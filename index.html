@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پورتفولیو سارا احمدی | ایلاستراتور</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="logo">سارا احمدی</div>
+      <ul class="nav-links"><li><a href="#works">کارها</a></li><li><a href="#contact">تماس</a></li></ul>
+      <button class="theme-toggle" id="themeToggle">حالت تاریک</button>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <h1>ایلاستریتور با روح فارسی</h1>
+      <p>طراحی کاراکتر، برند و ایلاستریشن کتاب برای محتوای فارسی.</p>
+      <a href="#works" class="btn">مشاهده کارها</a>
+    </div>
+  </section>
+  <section class="section" id="works">
+    <div class="container">
+      <h2>کارهای انتخابی</h2>
+      <div class="grid">
+        <div class="card"><h3>سری کتاب کودک</h3><p>ایلاستریشن جلد و داخلی</p></div>
+        <div class="card"><h3>برند کافه</h3><p>لوگو و هویت بصری کامل</p></div>
+        <div class="card"><h3>پوستر رویداد</h3><p>طراحی مینیمال فارسی</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <div class="container" style="text-align:center;">
+      <h2>همکاری کنیم؟</h2>
+      <a href="mailto:sara@example.com" class="btn">ارسال پیام</a>
+    </div>
+  </section>
+  <footer><div class="container"><p>© ۱۴۰۵ سارا احمدی</p></div></footer>
+  <script>
+    const t=document.getElementById('themeToggle');const h=document.documentElement;const s=localStorage.getItem('theme')||'light';h.setAttribute('data-theme',s);t.textContent=s==='dark'?'حالت روشن':'حالت تاریک';t.onclick=()=>{const n=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',n);localStorage.setItem('theme',n);t.textContent=n==='dark'?'حالت روشن':'حالت تاریک'};
+  </script>
+</body>
+</html>
